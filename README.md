@@ -324,6 +324,7 @@ This is how my LEET CODE Journery is going on.
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2288-apply-discount-to-prices) |
 | [2409-count-days-spent-together](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2486-append-characters-to-string-to-make-subsequence) |
