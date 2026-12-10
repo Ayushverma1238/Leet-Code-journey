@@ -766,6 +766,7 @@ This is how my LEET CODE Journery is going on.
 | [1075-project-employees-i](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1148-article-views-i) |
 | [1158-market-analysis-i](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1158-market-analysis-i) |
+| [1179-reformat-department-table](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1179-reformat-department-table) |
 | [1211-queries-quality-and-percentage](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
