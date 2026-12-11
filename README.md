@@ -344,6 +344,7 @@ This is how my LEET CODE Journery is going on.
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3498-reverse-degree-of-a-string) |
@@ -491,6 +492,7 @@ This is how my LEET CODE Journery is going on.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3153-sum-of-digit-differences-of-all-pairs) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3331-find-subtree-sizes-after-changes) |
