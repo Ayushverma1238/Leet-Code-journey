@@ -783,6 +783,7 @@ This is how my LEET CODE Journery is going on.
 | [1587-bank-account-summary-ii](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1587-bank-account-summary-ii) |
 | [1729-find-followers-count](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
+| [1890-the-latest-login-in-2020](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1890-the-latest-login-in-2020) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## K-D Tree
 |  |
