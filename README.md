@@ -785,6 +785,7 @@ This is how my LEET CODE Journery is going on.
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1890-the-latest-login-in-2020](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/1890-the-latest-login-in-2020) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+| [3220-odd-and-even-transactions](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3220-odd-and-even-transactions) |
 ## K-D Tree
 |  |
 | ------- |
