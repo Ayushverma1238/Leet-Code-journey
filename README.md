@@ -108,6 +108,7 @@ This is how my LEET CODE Journery is going on.
 | [3731-find-missing-elements](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3875-construct-uniform-parity-array-i) |
@@ -424,6 +425,7 @@ This is how my LEET CODE Journery is going on.
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Ayushverma1238/Leet-Code-journey/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sorting
